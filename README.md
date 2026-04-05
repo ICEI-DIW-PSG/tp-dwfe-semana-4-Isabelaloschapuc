@@ -9,19 +9,17 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Isabela Loscha Rajão Silva
+- Matricula: 915156
+- Proposta de projeto escolhida: Site de livros com recomendações, destaques e personalizado de acordo com o usuário.
+- Breve descrição sobre seu projeto: Plataforma simples e fácil de acessar que ajude o leitor a achar sua próxima leitura, com a personalização do site e o acesso da sua biblioteca de leitura. 
 
 
 ## Print do(s) wireframe(s) criado
-> Sugestão, use o Excalidraw para isso. Utilize esse [template básico](https://excalidraw.com/#json=LU-8hwcQEwzk11FwO8Opo,qPU9K6cNUEzlXzwOuKMIlQ) para você começar.
-
-
-<<  COLOQUE A IMAGEM AQUI >>
+![Wireframe](public/imagem/wireframe.png)
 
 
 ## Print da home-page criada
-
-<<  COLOQUE A IMAGEM AQUI >>
+![Home](public/imagem/Teladosite1.png)
+![Home](public/imagem/teladosite2.png)
+![Home](public/imagem/teladosite3.png)
