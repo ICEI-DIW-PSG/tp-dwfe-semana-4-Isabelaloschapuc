@@ -37,6 +37,9 @@ img#logo{
     text-decoration: none;
     color: #607184;
 }
+menu a:hover{
+    text-decoration: underline;
+}
 nav.perfil{
     
     display: flex;
@@ -216,4 +219,48 @@ section.recomendacao{
     width: 500px;
     margin-left: -100px;
     margin-top: 19px;
+}
+footer{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+footer a.contato{
+    text-align: left;
+    color: white;
+    text-decoration: none;
+    background-color: #9CA5AE;
+    font-size: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 5px;
+    border: 2px solid black;
+    margin-left: 70px;
+    margin-right: 20px;
+}
+a.contato:hover{
+    background-color: #304256;
+}
+footer a.site{
+    text-align: left;
+    color: white;
+    text-decoration: none;
+    background-color: #9CA5AE;
+    font-size: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 5px;
+    border: 2px solid black;
+}
+a.site:hover{
+    background-color: #304256;
+}
+footer input{
+    width: 130px;
+}
+.especi{
+    width: 350px;
+}
+#footer{
+    margin-left: 60%;
+    margin-top: -25px;
 }
